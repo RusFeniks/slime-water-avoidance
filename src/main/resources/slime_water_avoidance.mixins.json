@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.kasai.slime_water_avoidance.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "SlimeGoalMixin",
+    "SlimeAttackLookMixin",
+    "EarthSlimeWaterTimerMixin"
+  ],
+  "client": [
+    "FlameSlimeSteamMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
